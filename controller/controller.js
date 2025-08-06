@@ -124,7 +124,7 @@ module.exports = {
         //console.log(req.header('x-auth'));
         if (x_a_s == value){
             serv_LoginPLayer(data , (error, result) => {
-                //console.log(result)
+                console.log(result)
                 if (error){
                     return res.status(500).json({
                         success: 0,

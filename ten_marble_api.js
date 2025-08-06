@@ -7,9 +7,8 @@ require("dotenv").config()
 var http = require("http");
 var https = require("https");
 var fs = require("fs");
-var hostname = '0.0.0.0';
-// var hostname = '192.168.210.167';
-var port = 7000;
+var hostname = process.env.API_URL_LOCAL
+var port = process.env.API_PORT
 
 app.use(express.json())
 app.use(cors());
